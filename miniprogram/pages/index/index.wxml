@@ -1,0 +1,47 @@
+<view class="page">
+  <view class="board">
+    <view class="category-grid">
+      <block wx:for="{{categories}}" wx:key="key">
+        <view
+          class="category-item {{selectedCategory === item.key ? 'active' : ''}}"
+          bindtap="onCategoryChange"
+          data-category="{{item.key}}"
+        >
+          <view class="category-icon">{{item.icon}}</view>
+          <view class="category-label">{{item.label}}</view>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <view class="footer">
+    <view class="vitality-bar">
+      <view class="energy-icon">⚡</view>
+      <view class="energy-num">{{isProUser ? "∞" : vitality}}</view>
+      <view class="energy-plus" bindtap="addVitality">{{isProUser ? "PRO" : "购"}}</view>
+    </view>
+    <view class="tip-text">{{isProUser ? "永久版已解锁，可无限畅玩" : "先选分类再开始，开局消耗 1 体力"}}</view>
+  </view>
+
+  <view wx:if="{{showSetupPopup}}" class="popup-mask" bindtap="closeSetupPopup">
+    <view class="action-panel" catchtap="stopPropagation">
+      <view class="action-title">{{selectedCategoryLabel}}</view>
+      <view class="action-subtitle">选择游戏时长</view>
+      <view class="duration-row">
+        <block wx:for="{{durationOptions}}" wx:key="*this">
+          <view
+            class="duration-item {{selectedDuration === item ? 'active' : ''}}"
+            bindtap="onDurationChange"
+            data-duration="{{item}}"
+          >
+            {{item}}s
+          </view>
+        </block>
+      </view>
+      <view class="popup-actions">
+        <button class="cancel-btn" bindtap="closeSetupPopup">取消</button>
+        <button class="start-btn" bindtap="startGame">{{isProUser ? "开始游戏" : "开始（-1体力）"}}</button>
+      </view>
+    </view>
+  </view>
+</view>

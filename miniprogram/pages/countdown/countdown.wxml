@@ -1,0 +1,11 @@
+<view class="page">
+  <view class="title-wrap">
+    <view class="title">准备开始</view>
+  </view>
+  <view class="meta-row">
+    <view class="meta-chip">{{categoryLabel}}</view>
+    <view class="meta-chip">{{duration}} 秒局</view>
+  </view>
+  <view class="number {{count <= 1 ? 'final' : ''}}">{{count}}</view>
+  <view class="tip">请横屏拿稳手机，等待倒计时结束后开始作答</view>
+</view>

@@ -1,0 +1,159 @@
+﻿.page {
+  height: 100vh;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding-top: 10rpx;
+  padding-bottom: 10rpx;
+  padding-left: calc(14rpx + env(safe-area-inset-left));
+  padding-right: calc(14rpx + env(safe-area-inset-right));
+  display: flex;
+  flex-direction: column;
+  background:
+    linear-gradient(rgba(15, 23, 42, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.1) 1px, transparent 1px);
+  background-size: 26rpx 26rpx;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8rpx;
+}
+
+.chip {
+  flex: 1;
+  min-width: 0;
+  padding: 6rpx 8rpx;
+  border-radius: 999rpx;
+  background: rgba(15, 23, 42, 0.7);
+  color: #e2e8f0;
+  text-align: center;
+  font-size: 18rpx;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chip-time {
+  background: rgba(37, 99, 235, 0.75);
+}
+
+.alarm-icon {
+  margin-right: 4rpx;
+}
+
+.chip-score {
+  background: rgba(22, 163, 74, 0.75);
+}
+
+.sub-bar {
+  margin-top: 6rpx;
+  display: flex;
+  justify-content: space-between;
+  gap: 8rpx;
+}
+
+.sub-item {
+  width: 100%;
+  min-width: 0;
+  padding: 4rpx 8rpx;
+  border-radius: 10rpx;
+  background: rgba(148, 163, 184, 0.2);
+  color: #cbd5e1;
+  font-size: 16rpx;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card {
+  margin-top: 6rpx;
+  flex: 1;
+  width: 100%;
+  max-width: 100%;
+  border-radius: 14rpx;
+  background: linear-gradient(155deg, #2563eb, #0f172a);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12rpx 18rpx;
+  border: 1rpx solid rgba(255, 255, 255, 0.25);
+}
+
+.card-title {
+  margin-bottom: 10rpx;
+  color: #bfdbfe;
+  font-size: 18rpx;
+}
+
+.word {
+  width: 92%;
+  max-width: 92%;
+  text-align: center;
+  font-size: 58rpx;
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bottom-bar {
+  margin-top: 8rpx;
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+}
+
+.bottom-left {
+  flex: 1;
+  min-width: 0;
+}
+
+.hint-text {
+  color: #cbd5e1;
+  font-size: 16rpx;
+  margin-bottom: 4rpx;
+  padding-left: 4rpx;
+}
+
+.clip-btn {
+  margin: 0 0 6rpx 0;
+  width: 160rpx;
+  height: 42rpx;
+  line-height: 42rpx;
+  padding: 0;
+  border-radius: 8rpx;
+  background: #6366f1;
+  color: #ffffff;
+  font-size: 18rpx;
+}
+
+.state {
+  padding: 8rpx 10rpx;
+  border-radius: 10rpx;
+  background: rgba(15, 23, 42, 0.65);
+  color: #facc15;
+  font-size: 18rpx;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.finish-btn {
+  width: 170rpx;
+  height: 46rpx;
+  line-height: 46rpx;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ef4444;
+  color: #ffffff;
+  border-radius: 8rpx;
+  font-size: 18rpx;
+}

@@ -1,0 +1,24 @@
+<view class="page">
+  <view class="top-bar">
+    <view class="chip">{{categoryLabel}}</view>
+    <view class="chip chip-time"><text class="alarm-icon">⏰</text>{{remainSeconds}}s</view>
+    <view class="chip chip-score">答对 {{score}}</view>
+  </view>
+
+  <view class="sub-bar">
+    <view class="sub-item">已作答 {{totalAnswered}}</view>
+  </view>
+
+  <view class="card">
+    <view class="word">{{currentWord}}</view>
+  </view>
+
+  <view class="bottom-bar">
+    <view class="bottom-left">
+      <view class="hint-text">上翻正确 / 下翻错误</view>
+      <button wx:if="{{isClipCategory}}" class="clip-btn" bindtap="replayClip">重播片段</button>
+      <view class="state">{{stateText}}</view>
+    </view>
+    <button class="finish-btn" bindtap="finishEarly">结束本局</button>
+  </view>
+</view>

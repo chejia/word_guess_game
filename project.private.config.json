@@ -1,0 +1,7 @@
+{
+  "description": "local private config",
+  "projectname": "word-guess-game",
+  "setting": {
+    "compileHotReLoad": true
+  }
+}

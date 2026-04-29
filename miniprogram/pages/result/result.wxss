@@ -1,0 +1,79 @@
+.page {
+  height: 100vh;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 10rpx 12rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    linear-gradient(rgba(15, 23, 42, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.1) 1px, transparent 1px);
+  background-size: 26rpx 26rpx;
+}
+
+.panel {
+  width: 72%;
+  max-width: 620rpx;
+  padding: 12rpx;
+  border-radius: 12rpx;
+  background: rgba(15, 23, 42, 0.78);
+  border: 1rpx solid rgba(255, 255, 255, 0.22);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  text-align: center;
+  font-size: 26rpx;
+  font-weight: 700;
+  color: #f8fafc;
+  line-height: 1.1;
+}
+
+.score-main {
+  margin-top: 4rpx;
+  font-size: 48rpx;
+  line-height: 1;
+  font-weight: 800;
+  color: #facc15;
+}
+
+.score-label {
+  margin-top: 2rpx;
+  font-size: 16rpx;
+  color: #cbd5e1;
+}
+
+.card {
+  margin-top: 8rpx;
+  width: 100%;
+  background: rgba(148, 163, 184, 0.16);
+  border-radius: 10rpx;
+  padding: 6rpx 10rpx;
+}
+
+.item {
+  margin-top: 2rpx;
+  font-size: 16rpx;
+  color: #e2e8f0;
+  text-align: center;
+  line-height: 1.25;
+}
+
+.again-btn {
+  margin-top: 8rpx;
+  width: 100%;
+  height: 40rpx;
+  line-height: 40rpx;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  color: #ffffff;
+  border-radius: 8rpx;
+  font-size: 16rpx;
+  font-weight: 700;
+}

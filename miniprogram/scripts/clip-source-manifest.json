@@ -1,0 +1,702 @@
+[
+  {
+    "index": 1,
+    "songName": "《七里香》",
+    "sourcePath": "G:\\下载\\music\\七里香 (MV版) - 王俊凯.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 2,
+    "songName": "《夜曲》",
+    "sourcePath": "G:\\下载\\music\\夜曲 - Xai小爱.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 3,
+    "songName": "《青花瓷》",
+    "sourcePath": "G:\\下载\\music\\青花瓷 - 上海音乐出版社.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 4,
+    "songName": "《稻香》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 5,
+    "songName": "《晴天》",
+    "sourcePath": "G:\\下载\\music\\晴天 - Lucky小爱.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 6,
+    "songName": "《一路向北》",
+    "sourcePath": "G:\\下载\\music\\一路向北 - 赵乃吉.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 7,
+    "songName": "《告白气球》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 8,
+    "songName": "《龙卷风》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 9,
+    "songName": "《童话》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 10,
+    "songName": "《后来》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 11,
+    "songName": "《勇气》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 12,
+    "songName": "《听海》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 13,
+    "songName": "《爱情转移》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 14,
+    "songName": "《十年》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 15,
+    "songName": "《浮夸》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 16,
+    "songName": "《光辉岁月》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 17,
+    "songName": "《海阔天空》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 18,
+    "songName": "《平凡之路》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 19,
+    "songName": "《演员》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 20,
+    "songName": "《认真的雪》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 21,
+    "songName": "《江南》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 22,
+    "songName": "《曹操》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 23,
+    "songName": "《夜空中最亮的星》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 24,
+    "songName": "《小幸运》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 25,
+    "songName": "《匆匆那年》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 26,
+    "songName": "《体面》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 27,
+    "songName": "《年少有为》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 28,
+    "songName": "《泡沫》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 29,
+    "songName": "《红豆》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 30,
+    "songName": "《我愿意》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 31,
+    "songName": "《月亮代表我的心》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 32,
+    "songName": "《甜蜜蜜》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 33,
+    "songName": "《吻别》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 34,
+    "songName": "《一路上有你》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 35,
+    "songName": "《忘情水》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 36,
+    "songName": "《男人哭吧不是罪》",
+    "sourcePath": "G:\\下载\\music\\男人哭吧不是罪 (Live) - 刘德华.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 37,
+    "songName": "《冰雨》",
+    "sourcePath": "G:\\下载\\music\\冰雨(Live) - 刘德华.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 38,
+    "songName": "《上海滩》",
+    "sourcePath": "G:\\下载\\music\\上海滩 - 叶丽仪.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 39,
+    "songName": "《一剪梅》",
+    "sourcePath": "G:\\下载\\music\\一剪梅 - 费玉清.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 40,
+    "songName": "《千千阙歌》",
+    "sourcePath": "G:\\下载\\music\\千千阙歌 - 陈慧娴.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 41,
+    "songName": "《真的爱你》",
+    "sourcePath": "G:\\下载\\music\\真的爱你 - Beyond.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 42,
+    "songName": "《喜欢你》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 43,
+    "songName": "《遥远的她》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 44,
+    "songName": "《饿狼传说》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 45,
+    "songName": "《信仰》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 46,
+    "songName": "《过火》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 47,
+    "songName": "《第一次》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 48,
+    "songName": "《童年》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 49,
+    "songName": "《同桌的你》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 50,
+    "songName": "《外面的世界》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 51,
+    "songName": "《蓝莲花》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 52,
+    "songName": "《曾经的你》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 53,
+    "songName": "《旅行》",
+    "sourcePath": "G:\\下载\\music\\旅行 - 许巍.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 54,
+    "songName": "《故乡》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 55,
+    "songName": "《最炫民族风》",
+    "sourcePath": "G:\\下载\\music\\最炫民族风 - 凤凰传奇.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 56,
+    "songName": "《荷塘月色》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 57,
+    "songName": "《小苹果》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 58,
+    "songName": "《光年之外》",
+    "sourcePath": "G:\\下载\\music\\光年之外 - G.E.M.邓紫棋.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 59,
+    "songName": "《倒数》",
+    "sourcePath": "G:\\下载\\music\\倒数 - G.E.M.邓紫棋.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 60,
+    "songName": "《来自天堂的魔鬼》",
+    "sourcePath": "G:\\下载\\music\\来自天堂的魔鬼 - G.E.M.邓紫棋.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 61,
+    "songName": "《死了都要爱》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 62,
+    "songName": "《离歌》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 63,
+    "songName": "《海芋恋》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 64,
+    "songName": "《王妃》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 65,
+    "songName": "《隐形的翅膀》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 66,
+    "songName": "《宁夏》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 67,
+    "songName": "《暖暖》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 68,
+    "songName": "《可惜不是你》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 69,
+    "songName": "《分手快乐》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 70,
+    "songName": "《会呼吸的痛》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 71,
+    "songName": "《崇拜》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 72,
+    "songName": "《当你》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 73,
+    "songName": "《Hotel California》",
+    "sourcePath": "G:\\下载\\music\\Hotel California (2013 Remaster) - Eagles.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 74,
+    "songName": "《Yellow》",
+    "sourcePath": "G:\\下载\\music\\Yellow - Coldplay.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 75,
+    "songName": "《Fix You》",
+    "sourcePath": "G:\\下载\\music\\Fix You - Coldplay.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 76,
+    "songName": "《Believer》",
+    "sourcePath": "G:\\下载\\music\\Believer - Imagine Dragons、Lil Wayne.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 77,
+    "songName": "《Faded》",
+    "sourcePath": "G:\\下载\\music\\Faded - Alan Walker.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 78,
+    "songName": "《See You Again》",
+    "sourcePath": "G:\\下载\\music\\See You Again - Wiz Khalifa、Charlie Puth.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 79,
+    "songName": "《Hello》",
+    "sourcePath": "G:\\下载\\music\\Hello - Adele.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 80,
+    "songName": "《Shape of You》",
+    "sourcePath": "G:\\下载\\music\\Shape of You - Ed Sheeran.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 81,
+    "songName": "《My Heart Will Go On》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 82,
+    "songName": "《Yesterday Once More》",
+    "sourcePath": "G:\\下载\\music\\Yesterday Once More - Carpenters.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 83,
+    "songName": "《Rolling in the Deep》",
+    "sourcePath": "G:\\下载\\music\\Rolling in the Deep - Adele.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 84,
+    "songName": "《Someone Like You》",
+    "sourcePath": "G:\\下载\\music\\Someone Like You - Adele.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 85,
+    "songName": "《Bad Guy》",
+    "sourcePath": "G:\\下载\\music\\bad guy - Billie Eilish.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 86,
+    "songName": "《Unstoppable》",
+    "sourcePath": "G:\\下载\\music\\Unstoppable - Sia.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 87,
+    "songName": "《Counting Stars》",
+    "sourcePath": "G:\\下载\\music\\Counting Stars - OneRepublic.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 88,
+    "songName": "《Let It Go》",
+    "sourcePath": "G:\\下载\\music\\Let It Go (From _Frozen__Soundtrack Version) - Idina Menzel.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 89,
+    "songName": "《江南style》",
+    "sourcePath": "G:\\下载\\music\\Gangnam Style (강남스타일) - PSY.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 90,
+    "songName": "《新贵妃醉酒》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 91,
+    "songName": "《青藏高原》",
+    "sourcePath": "G:\\下载\\music\\青藏高原 - 韩红.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 92,
+    "songName": "《可可托海的牧羊人》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 93,
+    "songName": "《漠河舞厅》",
+    "sourcePath": "",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 94,
+    "songName": "《孤勇者》",
+    "sourcePath": "G:\\下载\\music\\孤勇者 - 陈奕迅.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 95,
+    "songName": "《起风了》",
+    "sourcePath": "G:\\下载\\music\\起风了 - 买辣椒也用券.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 96,
+    "songName": "《后来的我们》",
+    "sourcePath": "G:\\下载\\music\\后来的我们 - 五月天.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 97,
+    "songName": "《我的歌声里》",
+    "sourcePath": "G:\\下载\\music\\我的歌声里 - 曲婉婷.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 98,
+    "songName": "《成都》",
+    "sourcePath": "G:\\下载\\music\\成都 - 赵雷.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 99,
+    "songName": "《爱你》",
+    "sourcePath": "G:\\下载\\music\\爱你 - 王心凌.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  },
+  {
+    "index": 100,
+    "songName": "《嘉宾》",
+    "sourcePath": "G:\\下载\\music\\嘉宾 - 路飞文.mp3",
+    "startSec": 25,
+    "durationSec": 7
+  }
+]
